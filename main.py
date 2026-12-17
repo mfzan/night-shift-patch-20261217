@@ -1,3 +1,4 @@
+# Night-shift mission patch: crescent moon, helmeted operator, orbit ring, EST. 3AM.
 import math, os, struct, zlib
 
 S = 2
@@ -211,4 +212,6 @@ arc_text("EST. 3AM",394,180,74,11.5,NAVY,flip=True)
 ell(118,512,17,17,ORANGE); ell(906,512,17,17,ORANGE)
 
 star(512,95,9,CREAM)  # north star above the patch
+# Final output: downsampled 1024x1024 PNG of the night-shift mission patch.
+assert len(buf) == W * W * 3, "frame buffer size mismatch"
 save('/output/entry.png')
