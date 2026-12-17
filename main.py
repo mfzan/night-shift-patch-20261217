@@ -210,4 +210,5 @@ arc_text("NIGHT SHIFT",394,0,128,11.5,NAVY)
 arc_text("EST. 3AM",394,180,74,11.5,NAVY,flip=True)
 ell(118,512,17,17,ORANGE); ell(906,512,17,17,ORANGE)
 
+star(512,95,9,CREAM)  # north star above the patch
 save('/output/entry.png')
